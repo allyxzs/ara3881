@@ -1,0 +1,33 @@
+{
+ "n": 3881,
+ "name": "Document Fix Planner",
+ "function": "planner of accessible documents adaptations with steps, estimated costs and priorities",
+ "palette": "#7dd3fc",
+ "layout": "pilltop",
+ "port": 38810,
+ "defaults": [
+  32.0,
+  5.0,
+  200.0,
+  7.0
+ ],
+ "result": [
+  6400.0,
+  6.4,
+  21.88,
+  35.0
+ ],
+ "inputs": [
+  "Adaptation steps planned",
+  "Weeks available",
+  "Estimated cost per step",
+  "Priority steps first"
+ ],
+ "outputs": [
+  "Total estimated cost",
+  "Steps per week",
+  "Priority share (%)",
+  "Days in the plan"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"30\" cy=\"35\" r=\"11\" fill=\"#7dd3fc\"/><circle cx=\"62\" cy=\"35\" r=\"11\" fill=\"#7dd3fc\" opacity=\".65\"/><circle cx=\"92\" cy=\"35\" r=\"11\" fill=\"#7dd3fc\" opacity=\".4\"/><circle cx=\"46\" cy=\"72\" r=\"11\" fill=\"#7dd3fc\" opacity=\".8\"/><circle cx=\"78\" cy=\"72\" r=\"11\" fill=\"#7dd3fc\"/></svg>"
+}
