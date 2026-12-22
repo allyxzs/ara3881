@@ -1,0 +1,10 @@
+name: ara3881
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Document Fix Planner — planner of accessible documents adaptations with steps, estimated costs and priorities (ARA 3881, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3881:
+    main: src/main.cr
